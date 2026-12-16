@@ -64,4 +64,4 @@ dist/        Compiled dashboard assets loaded by WordPress
 
 ## License
 
-PixelCraft is licensed under **GPL-2.0-or-later**. See the license information in [`pixelcraft.php`](pixelcraft.php).
+PixelCraft is licensed under **GPL-2.0-or-later**. See [`license.txt`](license.txt).
