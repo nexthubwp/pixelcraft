@@ -1,0 +1,422 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the pixelcraft package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pixelcraft 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 01:08+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: pixelcraft.php:37
+msgid "PixelCraft needs PHP 8.1 or newer and was not loaded."
+msgstr ""
+
+#: includes/class-system-status.php:28
+msgid "Available"
+msgstr ""
+
+#: includes/class-system-status.php:29
+msgid "Not available"
+msgstr ""
+
+#: includes/class-system-status.php:33
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-system-status.php:34
+msgid "WordPress version"
+msgstr ""
+
+#: includes/class-system-status.php:35
+msgid ""
+"Recommended: better PNG and GIF results and full colour profile support."
+msgstr ""
+
+#: includes/class-system-status.php:37
+msgid "WebP support"
+msgstr ""
+
+#: includes/class-system-status.php:37
+msgid "Ask your host for GD or Imagick with WebP."
+msgstr ""
+
+#: includes/class-system-status.php:38
+msgid "AVIF support"
+msgstr ""
+
+#: includes/class-system-status.php:38
+msgid "Optional. This server cannot write AVIF files."
+msgstr ""
+
+#: includes/class-system-status.php:39
+msgid "Uploads folder"
+msgstr ""
+
+#: includes/class-system-status.php:39 includes/class-system-status.php:40
+msgid "Writable"
+msgstr ""
+
+#: includes/class-system-status.php:39 includes/class-system-status.php:40
+msgid "Not writable"
+msgstr ""
+
+#: includes/class-system-status.php:40
+msgid "Temporary folder"
+msgstr ""
+
+#: includes/class-system-status.php:41
+msgid "PHP memory limit"
+msgstr ""
+
+#: includes/class-system-status.php:45 includes/class-system-status.php:47
+#: includes/class-system-status.php:51
+msgid "Background processing"
+msgstr ""
+
+#: includes/class-system-status.php:45
+msgid "Off"
+msgstr ""
+
+#: includes/class-system-status.php:45
+msgid "Images are processed only while the PixelCraft dashboard is open."
+msgstr ""
+
+#: includes/class-system-status.php:47
+msgid "Working"
+msgstr ""
+
+#: includes/class-system-status.php:53
+msgid "Limited"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-system-status.php:55
+#, php-format
+msgid ""
+"This site cannot send requests to itself (%s). WP-Cron and the open "
+"dashboard do the work instead."
+msgstr ""
+
+#: includes/class-system-status.php:87
+msgid "Neither GD nor Imagick is installed, so images cannot be processed."
+msgstr ""
+
+#: includes/class-system-status.php:90
+msgid "PixelCraft needs your permission before it replaces image files."
+msgstr ""
+
+#. translators: %s: number of images.
+#: includes/class-system-status.php:94
+#, php-format
+msgid "%s image could not be optimized."
+msgid_plural "%s images could not be optimized."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-system-status.php:97
+msgid "WebP is switched on, but this server cannot create WebP files."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: includes/class-system-status.php:102
+#, php-format
+msgid "%s can also lazy-load images. Use only one lazy loader."
+msgstr ""
+
+#: includes/class-image-engine.php:85
+msgid "The file is damaged or is not an image."
+msgstr ""
+
+#: includes/class-image-engine.php:96
+msgid "The file is damaged or incomplete."
+msgstr ""
+
+#. translators: %s: megapixels.
+#: includes/class-image-engine.php:111
+#, php-format
+msgid "The image has %s megapixels, more than the limit in Settings."
+msgstr ""
+
+#: includes/class-image-engine.php:119
+msgid "The image is too large for the memory available to PHP on this server."
+msgstr ""
+
+#: includes/class-image-engine.php:147
+msgid "The image could not be read: "
+msgstr ""
+
+#: includes/class-image-engine.php:151
+msgid "CMYK images need the Imagick extension."
+msgstr ""
+
+#: includes/class-image-engine.php:156
+msgid "The image could not be read by this server."
+msgstr ""
+
+#. translators: %s: image type.
+#: includes/class-image-engine.php:237
+#, php-format
+msgid "This server cannot write %s images."
+msgstr ""
+
+#: includes/class-image-engine.php:250
+msgid "The image could not be written."
+msgstr ""
+
+#: includes/class-image-engine.php:324
+msgid "The new file did not pass the check, so the original was kept."
+msgstr ""
+
+#: includes/class-image-engine.php:421
+msgid "The JPEG file is damaged or incomplete."
+msgstr ""
+
+#: includes/class-image-engine.php:451
+msgid "The PNG file is damaged or incomplete."
+msgstr ""
+
+#: includes/class-image-engine.php:454
+msgid "Animated PNG files are left as they are."
+msgstr ""
+
+#: includes/class-image-engine.php:493
+msgid "The WebP file is damaged or incomplete."
+msgstr ""
+
+#: includes/class-image-engine.php:509
+msgid "GIF optimization needs the Imagick extension."
+msgstr ""
+
+#: includes/class-image-engine.php:515
+msgid "This image type is not supported."
+msgstr ""
+
+#: includes/class-filesystem.php:74
+msgid "The temporary folder in uploads is not writable."
+msgstr ""
+
+#. translators: %s: setting name.
+#: includes/class-settings.php:124
+#, php-format
+msgid "The value for \"%s\" is not valid."
+msgstr ""
+
+#: includes/class-media-library.php:45
+msgid "Working…"
+msgstr ""
+
+#: includes/class-media-library.php:46
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-media-library.php:87
+msgid "Optimized"
+msgstr ""
+
+#: includes/class-media-library.php:88
+msgid "Not optimized"
+msgstr ""
+
+#: includes/class-media-library.php:89
+msgid "Failed"
+msgstr ""
+
+#: includes/class-media-library.php:90
+msgid "Skipped"
+msgstr ""
+
+#. translators: 1: size, 2: percentage.
+#: includes/class-media-library.php:97
+#, php-format
+msgid "Saved %1$s (%2$s%%)"
+msgstr ""
+
+#: includes/class-media-library.php:112
+msgid "Retry"
+msgstr ""
+
+#: includes/class-media-library.php:112
+msgid "Optimize"
+msgstr ""
+
+#: includes/class-media-library.php:115 includes/class-media-library.php:127
+#: includes/class-bulk-optimizer.php:34
+msgid "Convert to WebP"
+msgstr ""
+
+#: includes/class-media-library.php:126
+msgid "Optimize with PixelCraft"
+msgstr ""
+
+#. translators: %s: number of images.
+#: includes/class-media-library.php:148
+#, php-format
+msgid "%s image was added to the PixelCraft queue."
+msgid_plural "%s images were added to the PixelCraft queue."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-media-library.php:148
+msgid "View progress"
+msgstr ""
+
+#: includes/class-media-library.php:150 includes/class-image-optimizer.php:96
+#: includes/class-bulk-optimizer.php:31
+msgid "Allow PixelCraft to replace your image files first."
+msgstr ""
+
+#: includes/class-media-library.php:150
+msgid "The images could not be queued."
+msgstr ""
+
+#: includes/class-media-library.php:151
+msgid "Open PixelCraft"
+msgstr ""
+
+#: includes/class-background-process.php:37
+msgid "Every minute (PixelCraft)"
+msgstr ""
+
+#: includes/class-image-converter.php:50
+msgid "This format is switched off."
+msgstr ""
+
+#. translators: %s: format name.
+#: includes/class-image-converter.php:54
+#, php-format
+msgid "This server cannot create %s files."
+msgstr ""
+
+#: includes/class-image-converter.php:57
+msgid "Only JPEG and PNG images are converted."
+msgstr ""
+
+#: includes/class-image-converter.php:60 includes/class-image-optimizer.php:106
+msgid "This image is being processed right now."
+msgstr ""
+
+#: includes/class-image-converter.php:94 includes/class-image-optimizer.php:135
+msgid "The image file is missing from the uploads folder."
+msgstr ""
+
+#: includes/class-image-converter.php:116
+msgid ""
+"This photo has a special colour profile that GD cannot carry over. "
+"Conversion needs Imagick."
+msgstr ""
+
+#: includes/class-image-converter.php:149
+msgid "The converted file could not be saved."
+msgstr ""
+
+#. translators: %s: format name.
+#: includes/class-image-converter.php:165
+#, php-format
+msgid "The original is already smaller than a %s copy."
+msgstr ""
+
+#: includes/class-svg-sanitizer.php:36
+msgid "This SVG file could not be checked for safety, so it was not uploaded."
+msgstr ""
+
+#: includes/class-image-optimizer.php:76 includes/class-rest-api.php:75
+msgid "This image does not exist."
+msgstr ""
+
+#: includes/class-image-optimizer.php:81
+msgid "This file type is not supported."
+msgstr ""
+
+#: includes/class-image-optimizer.php:84
+msgid "This format is switched off in Settings."
+msgstr ""
+
+#: includes/class-image-optimizer.php:247
+msgid "the file could not be replaced (check folder permissions)"
+msgstr ""
+
+#: includes/class-image-optimizer.php:275
+msgid "No file could be replaced. Check the permissions of the uploads folder."
+msgstr ""
+
+#: includes/class-image-optimizer.php:284
+msgid "Already as small as possible."
+msgstr ""
+
+#: includes/class-rest-api.php:175
+msgid ""
+"Allow PixelCraft to replace your image files first (PixelCraft → Overview)."
+msgstr ""
+
+#: includes/class-admin.php:91
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-admin.php:96
+msgid "The PixelCraft dashboard needs JavaScript."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:28
+msgid "Optimize images"
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:39
+msgid "WebP is switched off in Settings."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:41
+msgid "This server cannot create WebP files."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:60 includes/class-bulk-optimizer.php:103
+msgid "Unknown job type."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:68
+msgid "Another job is being prepared. Try again in a moment."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:73
+msgid "This job is already running."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:81
+msgid "Nothing to do: every image is already processed."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:175
+msgid "This job does not exist."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:186
+msgid "This is not possible in the current state of the job."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:190
+msgid "This job type is not available."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:253
+msgid "This job type is not available (is PixelCraft Pro active?)."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:294
+msgid ""
+"Processing stopped unexpectedly several times (often a memory or time limit "
+"of the server)."
+msgstr ""
+
+#: includes/class-bulk-optimizer.php:332
+msgid "There are no failed images."
+msgstr ""

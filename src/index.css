@@ -1,0 +1,70 @@
+@import '@fontsource-variable/geist';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. They live on the app root, so nothing leaks into WordPress. */
+#pixelcraft-root {
+  --background: 0 0% 100%;
+  --canvas: 240 5% 97%;
+  --foreground: 240 10% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 4%;
+  --primary: 240 6% 7%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 5% 96%;
+  --secondary-foreground: 240 6% 10%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 42%;
+  --accent: 240 5% 95%;
+  --accent-foreground: 240 6% 10%;
+  --border: 240 6% 90%;
+  --input: 240 5% 84%;
+  --ring: 240 6% 10%;
+  --radius: 0.625rem;
+  --sidebar: 240 6% 10%;
+  --sidebar-foreground: 240 5% 70%;
+  --sidebar-accent: 240 5% 17%;
+  --sidebar-border: 240 4% 18%;
+  --bar: 32px;
+
+  font-family: 'Geist Variable', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: hsl(var(--foreground));
+  background: hsl(var(--canvas));
+  min-height: calc(100vh - var(--bar));
+  -webkit-font-smoothing: antialiased;
+}
+
+/* WordPress around the app */
+.pixelcraft-page #wpcontent { padding-left: 0; }
+.pixelcraft-page #wpbody-content { padding-bottom: 0; float: none; }
+.pixelcraft-page #wpfooter, .pixelcraft-page #screen-meta, .pixelcraft-page #screen-meta-links { display: none; }
+@media (max-width: 782px) {
+  #pixelcraft-root { --bar: 46px; }
+  .pixelcraft-page.auto-fold #wpcontent { padding-left: 0; }
+}
+
+/* The part of Tailwind's preflight the components need, scoped; it also undoes wp-admin's element styles. */
+#pixelcraft-root *, #pixelcraft-root *::before, #pixelcraft-root *::after { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+#pixelcraft-root h1, #pixelcraft-root h2, #pixelcraft-root h3, #pixelcraft-root h4, #pixelcraft-root p, #pixelcraft-root ul, #pixelcraft-root ol, #pixelcraft-root li, #pixelcraft-root dl, #pixelcraft-root dd, #pixelcraft-root figure, #pixelcraft-root pre { margin: 0; padding: 0; font-size: inherit; font-weight: inherit; line-height: inherit; color: inherit; list-style: none; }
+#pixelcraft-root a { color: inherit; text-decoration: none; }
+#pixelcraft-root a:focus { box-shadow: none; outline: none; }
+#pixelcraft-root button { font: inherit; color: inherit; background: transparent; margin: 0; padding: 0; cursor: pointer; }
+#pixelcraft-root button:disabled { cursor: default; }
+#pixelcraft-root input, #pixelcraft-root textarea { font: inherit; color: inherit; margin: 0; min-height: 0; box-shadow: none; max-width: none; }
+#pixelcraft-root input:focus, #pixelcraft-root textarea:focus { box-shadow: none; outline: none; border-color: hsl(var(--input)); }
+#pixelcraft-root table { border-collapse: collapse; width: 100%; }
+#pixelcraft-root th { text-align: left; font-weight: inherit; }
+#pixelcraft-root td, #pixelcraft-root th { padding: 0; }
+#pixelcraft-root img, #pixelcraft-root svg { display: block; max-width: 100%; }
+#pixelcraft-root code, #pixelcraft-root pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: none; }
+#pixelcraft-root :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+#pixelcraft-root aside :focus-visible { outline-color: #fff; }
+#pixelcraft-root .tabular { font-variant-numeric: tabular-nums; }
+#pixelcraft-root .recharts-surface:focus, #pixelcraft-root .recharts-wrapper:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) { #pixelcraft-root *, #pixelcraft-root *::before { animation: none !important; transition: none !important; } }
+/* The toast component brings its own spacing; the reset above would remove it. */
+#pixelcraft-root [data-sonner-toast][data-styled='true'] { padding: 14px 16px; border: 1px solid hsl(var(--border)); color: hsl(var(--foreground)); }
+#pixelcraft-root [data-sonner-toast] [data-icon] { margin-right: 4px; }

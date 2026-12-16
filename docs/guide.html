@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PixelCraft guide</title><style>body{font:16px/1.65 system-ui,sans-serif;color:#18181b;max-width:760px;margin:0 auto;padding:48px 24px 96px}h1{font-size:30px;letter-spacing:-.02em;margin:0 0 4px}h2{font-size:20px;letter-spacing:-.01em;margin:44px 0 8px;padding-top:20px;border-top:1px solid #e4e4e7}h3{font-size:16px;margin:24px 0 4px}p,ul,ol{margin:8px 0}li{margin:4px 0}code{background:#f4f4f5;padding:1px 5px;border-radius:4px;font-size:14px}table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}td,th{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #e4e4e7}.lead{color:#52525b}</style></head><body>
+<h1>PixelCraft guide</h1><p class="lead">Optimize Images. Accelerate Websites.</p>
+
+<h2>First steps</h2>
+<ol><li>Open <b>PixelCraft</b> in the WordPress menu and choose <b>Review and allow</b>. PixelCraft never replaces a file before you agree.</li><li>Choose the compression mode under <b>Settings &gt; Compression</b>.</li><li>Open <b>Bulk Optimize</b> and start. You can close the page; the job goes on in the background.</li><li>To treat new images the same way, switch on <b>Optimize new uploads automatically</b> under <b>Settings &gt; General</b>.</li></ol>
+<p>The free version does not keep the old files. Make a backup of your site first if you may want them back.</p>
+<h2>Compression</h2>
+<table><tr><th>Type</th><th>Lossless</th><th>Lossy</th></tr>
+<tr><td>JPEG</td><td>Removes camera data, previews and comments. Pixels, colour profile and orientation stay.</td><td>Saved again with your quality setting.</td></tr>
+<tr><td>PNG</td><td>Stronger compression of the same pixels.</td><td>Up to 256 colours, unless that would be visible.</td></tr>
+<tr><td>WebP</td><td>Removes metadata.</td><td>Saved again with your quality setting.</td></tr>
+<tr><td>GIF</td><td>Smaller frames, only if every frame stays identical. Needs Imagick.</td><td>Same as lossless.</td></tr></table>
+<p>An image that was compressed with loss is never compressed again, so quality does not drop with each run. If the new file would not be smaller, the old one stays and the image is marked as skipped.</p>
+<h2>WebP</h2><p><code>photo.jpg</code> gets a copy named <code>photo.jpg.webp</code> in the same folder. Pages offer both, and the browser picks one. No link changes, and deleting an image deletes its copies.</p>
+<h2>Lazy loading</h2><p>PixelCraft adds the browser's own <code>loading="lazy"</code> where WordPress or your theme did not. The first images of a page, the logo and the featured image load right away. To exclude an image, add the class <code>skip-lazy</code> to it, or enter a part of its file name.</p>
+<h2>If a job does not move</h2><ul><li>Open <b>Tools</b>. "Background processing: Limited" means that your server blocks requests to itself. Keep the PixelCraft dashboard open, or let WP-Cron continue the job.</li><li>Lower <b>Batch size</b>, <b>Time per run</b> and <b>Largest image</b> under <b>Settings &gt; Performance</b> on small servers.</li><li>The optimization log under <b>Tools</b> shows the reason for each failed image.</li></ul>
+<h2>For developers</h2>
+<table><tr><th>Filter</th><th>Purpose</th></tr>
+<tr><td><code>pixelcraft_capability</code></td><td>Capability for the dashboard (default <code>manage_options</code>).</td></tr>
+<tr><td><code>pixelcraft_encode_options</code></td><td>Change compression options per image.</td></tr>
+<tr><td><code>pixelcraft_process_frontend</code></td><td>Return false to leave a page alone.</td></tr>
+<tr><td><code>pixelcraft_use_imagick</code></td><td>Return false to use GD only.</td></tr></table>
+<p>Actions: <code>pixelcraft_optimized</code>, <code>pixelcraft_converted</code>, <code>pixelcraft_file_replaced</code>, <code>pixelcraft_job_completed</code>. The class <code>pixelcraft-skip</code> on an image prevents the <code>&lt;picture&gt;</code> element.</p>
+
+</body></html>

@@ -1,0 +1,10 @@
+.column-pixelcraft { width: 190px; }
+.pixelcraft-panel { font-size: 12px; line-height: 1.6; }
+.pixelcraft-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-weight: 500; background: #f4f4f5; color: #3f3f46; }
+.pixelcraft-badge.is-optimized { background: #18181b; color: #fff; }
+.pixelcraft-badge.is-failed { background: #fef2f2; color: #b91c1c; }
+.pixelcraft-muted { color: #646970; }
+.pixelcraft-message { color: #646970; max-width: 240px; }
+.pixelcraft-actions { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.pixelcraft-result { margin-top: 4px; color: #646970; }
+.pixelcraft-result.is-error { color: #b91c1c; }
